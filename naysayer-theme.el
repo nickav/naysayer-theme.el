@@ -97,7 +97,7 @@
    `(compilation-warning ((t ,(list :foreground naysayer-theme-yellow
                                     :bold t
                                     :inherit 'unspecified))))
-   `(compilation-error ((t (:foreground, error))))
+   `(compilation-error ((t (:foreground ,error))))
    `(compilation-mode-line-fail ((t ,(list :foreground error
                                            :weight 'bold
                                            :inherit 'unspecified))))
